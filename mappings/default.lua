@@ -23,7 +23,7 @@ local mappings = {
   { "<C-S-n>", act.SpawnWindow, "new window" },
   { "<C-S-p>", act.ActivateCommandPalette, "command palette" },
   { "<C-S-r>", act.ReloadConfiguration, "reload config" },
-  { "<C-S-t>", act.SpawnTab "CurrentPaneDomain", "new pane" },
+  { "<C-t>", act.SpawnTab "CurrentPaneDomain", "new pane" }, -- nueva pestana
   {
     "<C-S-u>",
     act.CharSelect {
@@ -50,7 +50,7 @@ local mappings = {
 
   ---quick split and nav
   { '<C-S-">', act.SplitHorizontal { domain = "CurrentPaneDomain" }, "vsplit" },
-  { "<C-S-%>", act.SplitVertical { domain = "CurrentPaneDomain" }, "hsplit" },
+  { "<C-S-|>", act.SplitVertical { domain = "CurrentPaneDomain" }, "hsplit" },
   { "<C-M-h>", act.ActivatePaneDirection "Left", "move left" },
   { "<C-M-j>", act.ActivatePaneDirection "Down", "mode down" },
   { "<C-M-k>", act.ActivatePaneDirection "Up", "move up" },
