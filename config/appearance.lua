@@ -22,6 +22,10 @@ Config.background = {
 
 Config.bold_brightens_ansi_colors = "BrightAndBold"
 
+Config.window_background_opacity = 0.60 -- Opacidad del fondo (0 = transparente, 1 = opaco)
+Config.text_background_opacity = 0.85 -- Opacidad del texto (ajusta según prefieras)
+Config.win32_system_backdrop = "Acrylic"
+
 ---char select and command palette
 Config.char_select_bg_color = theme.brights[6]
 Config.char_select_fg_color = theme.background

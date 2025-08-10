@@ -5,13 +5,16 @@ local fs = require("utils.fn").fs
 
 local Config = {}
 
+--local font = "Iosevka Term"
+local font = "Iosevka Term"
+
 Config.adjust_window_size_when_changing_font_size = false
 Config.allow_square_glyphs_to_overflow_width = "WhenFollowedBySpace"
 Config.anti_alias_custom_block_glyphs = true
 
 Config.font = wt.font_with_fallback {
   {
-    family = "Iosevka Term", -- "ZedMono Nerd Font",
+    family = font, -- "ZedMono Nerd Font",
     weight = "Regular",
     harfbuzz_features = {
       -- "cv01", ---styles: a
@@ -53,9 +56,9 @@ Config.font = wt.font_with_fallback {
 }
 
 if fs.platform().is_win then
-  Config.font_size = 10.5
+  Config.font_size = 11
 else
-  Config.font_size = 10.5
+  Config.font_size = 11
 end
 
 Config.underline_position = -2.5
@@ -71,13 +74,13 @@ Config.font_rules = {
     italic = true,
     font = wt.font_with_fallback {
       {
-        family = "Iosevka Term",
+        family = font,
         style = "Italic",
         weight = "Regular",
         stretch = "Normal",
         harfbuzz_features = monaspace_features,
       },
-      { family = "Iosevka Term" },
+      { family = font },
     },
   },
   {
@@ -85,13 +88,13 @@ Config.font_rules = {
     italic = true,
     font = wt.font_with_fallback {
       {
-        family = "Iosevka Term",
+        family = font,
         style = "Italic",
         weight = "ExtraBold",
         harfbuzz_features = monaspace_features,
         scale = 1.1,
       },
-      { family = "Iosevka Term" },
+      { family = font },
     },
   },
 }
