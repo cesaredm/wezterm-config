@@ -67,9 +67,26 @@ Config.visual_bell = {
 
 ---window appearance
 Config.window_padding = { left = 2, right = 2, top = 2, bottom = 1 }
+-- Config.integrated_title_button_alignment = "Right"   -- (original: "Windows" style title bar)
+-- Config.integrated_title_button_style = "Windows"     -- commented: replaced by Gnome
+-- Config.integrated_title_buttons = { "Hide", "Maximize", "Close" }  -- (original)
+Config.window_decorations = "INTEGRATED_BUTTONS|RESIZE"
 Config.integrated_title_button_alignment = "Right"
-Config.integrated_title_button_style = "Windows"
+Config.integrated_title_button_style = "Gnome"
 Config.integrated_title_buttons = { "Hide", "Maximize", "Close" }
+
+Config.window_frame = {
+  active_titlebar_bg              = theme.tab_bar.background,
+  active_titlebar_fg              = theme.foreground,
+  active_titlebar_border_bottom   = theme.background,
+  inactive_titlebar_bg            = theme.background,
+  inactive_titlebar_fg            = theme.brights[1],
+  inactive_titlebar_border_bottom = theme.background,
+  button_fg       = theme.brights[1],
+  button_bg       = theme.tab_bar.background,
+  button_hover_fg = theme.foreground,
+  button_hover_bg = theme.brights[6],
+}
 
 ---exit behavior
 Config.clean_exit_codes = { 130 }

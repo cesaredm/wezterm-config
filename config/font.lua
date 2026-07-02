@@ -6,7 +6,11 @@ local fs = require("utils.fn").fs
 local Config = {}
 
 --local font = "Iosevka Term"
-local font = "Iosevka Term"
+local font = "Google Sans Code"
+--local font = "Cascadia Code"
+--local font = "ComicShannsMono Nerd Font Mono"
+--local font = "FantasqueSansM Nerd Font"
+--local font = "JetBrains Mono"
 
 Config.adjust_window_size_when_changing_font_size = false
 Config.allow_square_glyphs_to_overflow_width = "WhenFollowedBySpace"

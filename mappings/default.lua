@@ -49,8 +49,8 @@ local mappings = {
   },
 
   ---quick split and nav
-  { '<C-S-">', act.SplitHorizontal { domain = "CurrentPaneDomain" }, "vsplit" },
-  { "<C-S-|>", act.SplitVertical { domain = "CurrentPaneDomain" }, "hsplit" },
+  -- { '<C-S-">', act.SplitHorizontal { domain = "CurrentPaneDomain" }, "vsplit" },
+  { "<C-S-h>", act.SplitVertical { domain = "CurrentPaneDomain" }, "hsplit" },
   { "<C-M-h>", act.ActivatePaneDirection "Left", "move left" },
   { "<C-M-j>", act.ActivatePaneDirection "Down", "mode down" },
   { "<C-M-k>", act.ActivatePaneDirection "Up", "move up" },
